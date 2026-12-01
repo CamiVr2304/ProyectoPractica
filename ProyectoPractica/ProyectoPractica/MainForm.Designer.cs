@@ -8,7 +8,7 @@
  */
 namespace ProyectoPractica
 {
-	partial class FrmMenu
+	partial class FrmLogin
 	{
 		/// <summary>
 		/// Designer variable used to keep track of non-visual components.
@@ -85,7 +85,7 @@ namespace ProyectoPractica
 			this.btnEntrar.UseVisualStyleBackColor = true;
 			this.btnEntrar.Click += new System.EventHandler(this.BtnEntrarClick);
 			// 
-			// FrmMenu
+			// FrmLogin
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -95,8 +95,8 @@ namespace ProyectoPractica
 			this.Controls.Add(this.txtUsuario);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
-			this.Name = "FrmMenu";
-			this.Text = "Menu Principal";
+			this.Name = "FrmLogin";
+			this.Text = "Login";
 			this.Load += new System.EventHandler(this.MainFormLoad);
 			this.ResumeLayout(false);
 			this.PerformLayout();

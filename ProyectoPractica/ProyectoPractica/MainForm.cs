@@ -16,9 +16,9 @@ namespace ProyectoPractica
 	/// <summary>
 	/// Description of MainForm.
 	/// </summary>
-	public partial class FrmMenu : Form
+	public partial class FrmLogin : Form
 	{
-		public FrmMenu()
+		public FrmLogin()
 		{
 			//
 			// The InitializeComponent() call is required for Windows Forms designer support.
@@ -42,7 +42,7 @@ namespace ProyectoPractica
             }
             else
             {
-                FrmMenu menu = new FrmMenu();
+                FrmLogin menu = new FrmLogin();
                 this.Hide();
                 menu.ShowDialog();
                 this.Close();
